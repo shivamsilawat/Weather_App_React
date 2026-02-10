@@ -1,0 +1,23 @@
+
+.weatherInfo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+   
+    
+}
+
+.cardinfo{
+
+    border: 1px solid rgb(244, 247, 254);
+    width: 300px;
+    border-radius: 20px;
+    
+}
+
+.weatherApp{
+  
+    text-align: center;
+   
+}
